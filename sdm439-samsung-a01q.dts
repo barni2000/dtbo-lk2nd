@@ -1,0 +1,6 @@
+/dts-v1/;
+
+/ {
+	qcom,board-id = <0xb 0>;
+	__fixups__ {};
+};
